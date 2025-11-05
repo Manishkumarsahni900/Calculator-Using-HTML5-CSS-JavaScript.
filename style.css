@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap');
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.container{
+    display: grid;
+    place-items: center;
+    height: 67vh;
+    width: 45%;
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+}
+
+.button{
+    font-weight: 600;
+    width: 63px;
+    font-size: 14px;
+    padding: 21px;
+    margin: 0 3px;
+    border: 2px solid black;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.row{
+    margin: 8px 0;
+}
+
+.row input{
+    height: 30px;
+    width: 281px;
+    font-size: 19px;
+    margin: 10px;
+    padding: 10px 0;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.AC{
+    background: #fcb024;
+}
